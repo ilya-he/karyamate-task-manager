@@ -155,6 +155,12 @@ streamlit run frontend.py
 🔜 Deployment (Render/Heroku + Streamlit Cloud)
 
 
+# KaryaMate – Task Manager Web Application
 
+**Developer / Maintainer:** Loghman Heidari 
+
+This project was developed as part of a team course project.
+Original base repo: https://github.com/erprakash26/karyamate
+ 
 ✨ KaryaMate — Your Smart Companion for Tasks.
 
